@@ -1,26 +1,47 @@
 {
-  "name": "ourvote-frontend",
+  "name": "ourvote-app",
   "version": "1.0.0",
+  "description": "OurVote - A React Native voting application with Node.js backend",
   "main": "index.js",
   "scripts": {
+    "setup": "node setup.js",
+    "test-api": "node test-api.js",
     "start": "react-native start",
     "android": "react-native run-android",
-    "ios": "react-native run-ios"
+    "ios": "react-native run-ios",
+    "backend": "cd backend && npm run dev",
+    "backend:start": "cd backend && npm start",
+    "frontend": "cd frontend && npm start",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "clean": "cd android && ./gradlew clean && cd ..",
+    "clean:all": "rm -rf node_modules && npm install && cd android && ./gradlew clean && cd ..",
+    "reset-cache": "npx react-native start --reset-cache"
   },
   "dependencies": {
-    "@react-navigation/native": "^6.1.6",
-    "@react-navigation/bottom-tabs": "^6.5.7",
-    "@react-navigation/stack": "^6.3.16",
-    "react-native-gesture-handler": "^2.12.0",
-    "react-native-reanimated": "^3.6.2",
-    "react-native-screens": "^3.30.0",
-    "react-native-safe-area-context": "^4.8.1",
     "@react-native-community/masked-view": "^0.1.11",
+    "@react-navigation/bottom-tabs": "^6.5.7",
+    "@react-navigation/native": "^6.1.6",
+    "@react-navigation/stack": "^6.3.16",
+    "@rnmapbox/maps": "^10.1.39",
+    "axios": "^1.4.0",
     "react": "18.2.0",
-    "react-native": "0.72.0",
-    "@rnmapbox/maps": "^10.1.39"
+    "react-native": "^0.72.17",
+    "react-native-gesture-handler": "^2.28.0",
+    "react-native-reanimated": "^3.6.2",
+    "react-native-safe-area-context": "^4.8.1",
+    "react-native-screens": "^3.30.0",
+    "react-native-vector-icons": "^10.3.0"
   },
   "devDependencies": {
     "@react-native-community/cli": "latest"
-  }
+  },
+  "keywords": [
+    "react-native",
+    "voting",
+    "elections",
+    "nodejs",
+    "mongodb"
+  ],
+  "author": "OurVote Team",
+  "license": "MIT"
 }

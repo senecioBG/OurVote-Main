@@ -8,6 +8,7 @@ import SearchScreen from './screens/SearchScreen';
 import LoginScreen from './screens/LoginScreen';
 import RegisterScreen from './screens/RegisterScreen';
 import EventDetailsScreen from './screens/EventDetailsScreen';
+import MapScreen from './components/MapScreen';
 
 function PlaceholderScreen({ title }) {
   return (
@@ -22,14 +23,72 @@ const Stack = createStackNavigator();
 
 function MainTabs({ navigation }) {
   return (
-    <Tab.Navigator initialRouteName="Today">
-      <Tab.Screen name="Today" component={HomeScreen} />
-      <Tab.Screen name="Week" children={() => <PlaceholderScreen title="Week" />} />
-      <Tab.Screen name="Month" children={() => <PlaceholderScreen title="Month" />} />
-      <Tab.Screen name="Calendar" children={() => <PlaceholderScreen title="Calendar" />} />
+    <Tab.Navigator 
+      initialRouteName="Today"
+      screenOptions={{
+        tabBarActiveTintColor: '#007AFF',
+        tabBarInactiveTintColor: '#8E8E93',
+        tabBarStyle: {
+          backgroundColor: '#fff',
+          borderTopWidth: 1,
+          borderTopColor: '#E5E5EA',
+        },
+        headerShown: false,
+      }}
+    >
+      <Tab.Screen 
+        name="Today" 
+        component={HomeScreen}
+        options={{
+          tabBarLabel: 'Today',
+          tabBarIcon: ({ color, size }) => (
+            <Text style={{ color, fontSize: size }}>📅</Text>
+          ),
+        }}
+      />
+      <Tab.Screen 
+        name="Week" 
+        component={() => <PlaceholderScreen title="Week View" />}
+        options={{
+          tabBarLabel: 'Week',
+          tabBarIcon: ({ color, size }) => (
+            <Text style={{ color, fontSize: size }}>📊</Text>
+          ),
+        }}
+      />
+      <Tab.Screen 
+        name="Month" 
+        component={() => <PlaceholderScreen title="Month View" />}
+        options={{
+          tabBarLabel: 'Month',
+          tabBarIcon: ({ color, size }) => (
+            <Text style={{ color, fontSize: size }}>📈</Text>
+          ),
+        }}
+      />
+      <Tab.Screen 
+        name="Calendar" 
+        component={() => <PlaceholderScreen title="Calendar" />}
+        options={{
+          tabBarLabel: 'Calendar',
+          tabBarIcon: ({ color, size }) => (
+            <Text style={{ color, fontSize: size }}>🗓️</Text>
+          ),
+        }}
+      />
+      <Tab.Screen 
+        name="Map" 
+        component={MapScreen}
+        options={{
+          tabBarLabel: 'Map',
+          tabBarIcon: ({ color, size }) => (
+            <Text style={{ color, fontSize: size }}>🗺️</Text>
+          ),
+        }}
+      />
       <Tab.Screen 
         name="Search" 
-        children={() => (
+        component={() => (
           <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
             <TouchableOpacity 
               onPress={() => navigation.navigate('SearchModal')}
@@ -38,7 +97,13 @@ function MainTabs({ navigation }) {
               <Text style={{ color: '#fff', fontSize: 16 }}>Open Search</Text>
             </TouchableOpacity>
           </View>
-        )} 
+        )}
+        options={{
+          tabBarLabel: 'Search',
+          tabBarIcon: ({ color, size }) => (
+            <Text style={{ color, fontSize: size }}>🔍</Text>
+          ),
+        }}
       />
     </Tab.Navigator>
   );
@@ -47,19 +112,37 @@ function MainTabs({ navigation }) {
 export default function App() {
   return (
     <NavigationContainer>
-      <Stack.Navigator screenOptions={{ headerShown: false }} initialRouteName="Login">
+      <Stack.Navigator 
+        screenOptions={{ 
+          headerShown: false,
+          cardStyle: { backgroundColor: '#fff' }
+        }} 
+        initialRouteName="Login"
+      >
         <Stack.Screen name="Login" component={LoginScreen} />
         <Stack.Screen name="Register" component={RegisterScreen} />
         <Stack.Screen name="Main" component={MainTabs} />
         <Stack.Screen 
           name="SearchModal" 
           component={SearchScreen}
-          options={{ presentation: 'modal' }}
+          options={{ 
+            presentation: 'modal',
+            headerShown: true,
+            title: 'Search Events',
+            headerStyle: { backgroundColor: '#007AFF' },
+            headerTintColor: '#fff',
+          }}
         />
         <Stack.Screen 
           name="EventDetails" 
           component={EventDetailsScreen}
-          options={{ presentation: 'card' }}
+          options={{ 
+            presentation: 'card',
+            headerShown: true,
+            title: 'Event Details',
+            headerStyle: { backgroundColor: '#007AFF' },
+            headerTintColor: '#fff',
+          }}
         />
       </Stack.Navigator>
     </NavigationContainer>

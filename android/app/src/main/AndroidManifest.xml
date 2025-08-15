@@ -1,8 +1,10 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.ourvotefrontend">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 
     <application
       android:name=".MainApplication"
@@ -11,7 +13,12 @@
       android:roundIcon="@mipmap/ic_launcher_round"
       android:allowBackup="false"
       android:theme="@style/AppTheme">
-      <meta-data android:name="com.mapbox.token" android:value="pk.eyJ1IjoiandpY2tzOTkiLCJhIjoiY21iemtmMWN2MDBoNTJqcHp1b3k1ZHl3bSJ9.SO0flBFSBgETa2_QmzOhQQ" />
+      
+      <!-- Mapbox configuration -->
+      <meta-data 
+        android:name="com.mapbox.token" 
+        android:value="pk.eyJ1IjoiandpY2tzOTkiLCJhIjoiY21iemtmMWN2MDBoNTJqcHp1b3k1ZHl3bSJ9.SO0flBFSBgETa2_QmzOhQQ" />
+      
       <activity
         android:name=".MainActivity"
         android:label="@string/app_name"
@@ -25,4 +32,4 @@
         </intent-filter>
       </activity>
     </application>
-</manifest> 
+</manifest>

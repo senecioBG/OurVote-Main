@@ -1,0 +1,123 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.ourvotetemp"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+11-->Z:\Projects\Senecio\OurVote-Main\android\app\src\debug\AndroidManifest.xml:5:5-77
+11-->Z:\Projects\Senecio\OurVote-Main\android\app\src\debug\AndroidManifest.xml:5:22-75
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:3:5-67
+12-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:3:22-64
+13    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+13-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:4:5-79
+13-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:4:22-76
+14    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+14-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:5:5-81
+14-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:5:22-78
+15    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+15-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:6:5-79
+15-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:6:22-76
+16    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+16-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:7:5-81
+16-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:7:22-78
+17    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+17-->[com.facebook.flipper:flipper:0.182.0] C:\Users\ahfaz\.gradle\caches\transforms-3\217b604f5ddcdcfe37a661969cacf1c4\transformed\jetified-flipper-0.182.0\AndroidManifest.xml:16:5-76
+17-->[com.facebook.flipper:flipper:0.182.0] C:\Users\ahfaz\.gradle\caches\transforms-3\217b604f5ddcdcfe37a661969cacf1c4\transformed\jetified-flipper-0.182.0\AndroidManifest.xml:16:22-73
+18
+19    <application
+19-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:9:5-34:19
+20        android:name="com.ourvotetemp.MainApplication"
+20-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:10:7-38
+21        android:allowBackup="false"
+21-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:14:7-34
+22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+22-->[androidx.core:core:1.7.0] C:\Users\ahfaz\.gradle\caches\transforms-3\5e04403273b70fbb629b6c6ca6bdf801\transformed\core-1.7.0\AndroidManifest.xml:24:18-86
+23        android:debuggable="true"
+24        android:extractNativeLibs="true"
+25        android:icon="@mipmap/ic_launcher"
+25-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:12:7-41
+26        android:label="@string/app_name"
+26-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:11:7-39
+27        android:roundIcon="@mipmap/ic_launcher_round"
+27-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:13:7-52
+28        android:theme="@style/AppTheme"
+28-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:15:7-38
+29        android:usesCleartextTraffic="true" >
+29-->Z:\Projects\Senecio\OurVote-Main\android\app\src\debug\AndroidManifest.xml:8:9-44
+30        <activity
+30-->Z:\Projects\Senecio\OurVote-Main\android\app\src\debug\AndroidManifest.xml:11:9-111
+31            android:name="com.facebook.react.devsupport.DevSettingsActivity"
+31-->Z:\Projects\Senecio\OurVote-Main\android\app\src\debug\AndroidManifest.xml:11:19-83
+32            android:exported="false" />
+32-->Z:\Projects\Senecio\OurVote-Main\android\app\src\debug\AndroidManifest.xml:11:84-108
+33        <!-- Mapbox configuration -->
+34        <meta-data
+34-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:18:7-20:118
+35            android:name="com.mapbox.token"
+35-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:19:9-40
+36            android:value="pk.eyJ1IjoiandpY2tzOTkiLCJhIjoiY21iemtmMWN2MDBoNTJqcHp1b3k1ZHl3bSJ9.SO0flBFSBgETa2_QmzOhQQ" />
+36-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:20:9-115
+37
+38        <activity
+38-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:22:7-33:18
+39            android:name="com.ourvotetemp.MainActivity"
+39-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:23:9-37
+40            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+40-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:25:9-118
+41            android:exported="true"
+41-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:28:9-32
+42            android:label="@string/app_name"
+42-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:24:9-41
+43            android:launchMode="singleTask"
+43-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:26:9-40
+44            android:windowSoftInputMode="adjustResize" >
+44-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:27:9-51
+45            <intent-filter>
+45-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:29:9-32:25
+46                <action android:name="android.intent.action.MAIN" />
+46-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:30:13-65
+46-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:30:21-62
+47
+48                <category android:name="android.intent.category.LAUNCHER" />
+48-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:31:13-73
+48-->Z:\Projects\Senecio\OurVote-Main\android\app\src\main\AndroidManifest.xml:31:23-70
+49            </intent-filter>
+50        </activity>
+51
+52        <meta-data
+52-->[com.facebook.soloader:soloader:0.10.5] C:\Users\ahfaz\.gradle\caches\transforms-3\94e1a6a603b72252d47187fca5e23231\transformed\jetified-soloader-0.10.5\AndroidManifest.xml:12:9-14:37
+53            android:name="com.facebook.soloader.enabled"
+53-->[com.facebook.soloader:soloader:0.10.5] C:\Users\ahfaz\.gradle\caches\transforms-3\94e1a6a603b72252d47187fca5e23231\transformed\jetified-soloader-0.10.5\AndroidManifest.xml:13:13-57
+54            android:value="false" />
+54-->[com.facebook.soloader:soloader:0.10.5] C:\Users\ahfaz\.gradle\caches\transforms-3\94e1a6a603b72252d47187fca5e23231\transformed\jetified-soloader-0.10.5\AndroidManifest.xml:14:13-34
+55
+56        <provider
+56-->[androidx.emoji2:emoji2:1.0.0] C:\Users\ahfaz\.gradle\caches\transforms-3\18a6c5240636da0bb80a8bba5a60a03c\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:26:9-34:20
+57            android:name="androidx.startup.InitializationProvider"
+57-->[androidx.emoji2:emoji2:1.0.0] C:\Users\ahfaz\.gradle\caches\transforms-3\18a6c5240636da0bb80a8bba5a60a03c\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:27:13-67
+58            android:authorities="com.ourvotetemp.androidx-startup"
+58-->[androidx.emoji2:emoji2:1.0.0] C:\Users\ahfaz\.gradle\caches\transforms-3\18a6c5240636da0bb80a8bba5a60a03c\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:28:13-68
+59            android:exported="false" >
+59-->[androidx.emoji2:emoji2:1.0.0] C:\Users\ahfaz\.gradle\caches\transforms-3\18a6c5240636da0bb80a8bba5a60a03c\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:29:13-37
+60            <meta-data
+60-->[androidx.emoji2:emoji2:1.0.0] C:\Users\ahfaz\.gradle\caches\transforms-3\18a6c5240636da0bb80a8bba5a60a03c\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:31:13-33:52
+61                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+61-->[androidx.emoji2:emoji2:1.0.0] C:\Users\ahfaz\.gradle\caches\transforms-3\18a6c5240636da0bb80a8bba5a60a03c\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:32:17-75
+62                android:value="androidx.startup" />
+62-->[androidx.emoji2:emoji2:1.0.0] C:\Users\ahfaz\.gradle\caches\transforms-3\18a6c5240636da0bb80a8bba5a60a03c\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:33:17-49
+63            <meta-data
+63-->[androidx.lifecycle:lifecycle-process:2.4.0] C:\Users\ahfaz\.gradle\caches\transforms-3\a6ae02faf20dcfab99be7dcb4bd6a68d\transformed\jetified-lifecycle-process-2.4.0\AndroidManifest.xml:31:13-33:52
+64                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+64-->[androidx.lifecycle:lifecycle-process:2.4.0] C:\Users\ahfaz\.gradle\caches\transforms-3\a6ae02faf20dcfab99be7dcb4bd6a68d\transformed\jetified-lifecycle-process-2.4.0\AndroidManifest.xml:32:17-78
+65                android:value="androidx.startup" />
+65-->[androidx.lifecycle:lifecycle-process:2.4.0] C:\Users\ahfaz\.gradle\caches\transforms-3\a6ae02faf20dcfab99be7dcb4bd6a68d\transformed\jetified-lifecycle-process-2.4.0\AndroidManifest.xml:33:17-49
+66        </provider>
+67    </application>
+68
+69</manifest>
